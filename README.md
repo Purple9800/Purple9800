@@ -3,7 +3,7 @@
 ## 👋 Hello there! Welcome to my GitHub
 I'm Purple
 
-I'm a passionate developer who loves building cool stuff and diving deep into code. Whether it's backend logic, front-end magic, or anything in between — I'm always up for a challenge and constantly learning new things.
+Yoo prompt engineer out here 🥱🥱
 
 ### 🧰 Technologies & Tools I Work With:
 
